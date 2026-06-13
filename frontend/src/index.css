@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .chat-bubble-agent {
+    @apply bg-white border border-gray-200 text-gray-800 rounded-2xl rounded-tl-sm px-4 py-3 max-w-lg shadow-sm;
+  }
+  .chat-bubble-user {
+    @apply bg-indigo-600 text-white rounded-2xl rounded-tr-sm px-4 py-3 max-w-lg shadow-sm;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+
+/* Prose-like markdown rendering in chat */
+.chat-markdown strong { font-weight: 600; }
+.chat-markdown ul { list-style: disc; padding-left: 1.25rem; margin-top: 0.5rem; }
+.chat-markdown li { margin-bottom: 0.25rem; }
+.chat-markdown p { margin-bottom: 0.5rem; }
+.chat-markdown code { background: rgba(0,0,0,0.08); padding: 2px 6px; border-radius: 4px; font-family: monospace; font-size: 0.85em; }
